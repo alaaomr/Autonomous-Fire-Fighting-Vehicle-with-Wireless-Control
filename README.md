@@ -1,4 +1,4 @@
-# -Autonomous-Fire-Fighting-Vehicle-with-Wireless-Control
+![Schematic](https://github.com/user-attachments/assets/d8079335-a80b-4f86-afe5-e84f7dd0a769)# -Autonomous-Fire-Fighting-Vehicle-with-Wireless-Control
 The project
  addresses the critical need for autonomous fire suppression in hazardous environ
 ments where human intervention poses significant risks. The robot integrates flame
@@ -11,3 +11,4 @@ mote control, mounted on a mobile chassis powered by DC motors. Over twelve
  embedded systems and IoT technologies in enhancing safety and efficiency in fire
  response, offering a scalable solution for real-world emergency scenarios.
  
+![Schematic](https://github.com/user-attachments/assets/15eb7e34-0551-44ac-b322-55552361438d)
