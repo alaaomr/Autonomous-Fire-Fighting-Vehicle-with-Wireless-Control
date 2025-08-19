@@ -1,4 +1,4 @@
-# -Autonomous-Fire-Fighting-Vehicle-with-Wireless-Control
+# Autonomous-Fire-Fighting-Vehicle-with-Wireless-Control
 The project
  addresses the critical need for autonomous fire suppression in hazardous environ
 ments where human intervention poses significant risks. The robot integrates flame
