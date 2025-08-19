@@ -1,4 +1,4 @@
-![Schematic](https://github.com/user-attachments/assets/d8079335-a80b-4f86-afe5-e84f7dd0a769)# -Autonomous-Fire-Fighting-Vehicle-with-Wireless-Control
+# -Autonomous-Fire-Fighting-Vehicle-with-Wireless-Control
 The project
  addresses the critical need for autonomous fire suppression in hazardous environ
 ments where human intervention poses significant risks. The robot integrates flame
