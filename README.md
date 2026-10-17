@@ -1,7 +1,6 @@
 # Autonomous-Fire-Fighting-Vehicle-with-Wireless-Control
 The project
- addresses the critical need for autonomous fire suppression in hazardous environ
-ments where human intervention poses significant risks. The robot integrates flame
+ addresses the critical need for autonomous fire suppression in hazardous environments where human intervention poses significant risks. The robot integrates flame
  sensors, a submersible water pump, and a Wi-Fi-enabled ESP8266 module for re
 mote control, mounted on a mobile chassis powered by DC motors. Over twelve
  weeks, the team progressed from ideation to a functional prototype, overcoming
